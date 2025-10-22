@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+     <!-- 🔹 NAVBAR -->
+  <nav class="navbar">
+    <div class="left-section">
+      <div class="menu-icon" id="menu-btn">&#9776;</div>
+    </div>
+
+    <div class="nav-links" id="nav-links">
+      <a href="#">Inicio</a>
+      <a href="#">Colección</a>
+      <a href="#">Sobre nosotros</a>
+      <a href="#">Contactos</a>
+    </div>
+
+    <div class="right-section">
+      <a href="#" class="btn login">Iniciar sesión</a>
+      <a href="#" class="btn register">Registrarse</a>
+    </div>
+
+  </nav>
+
+  <!-- 🔹 SECCIONES PRINCIPALES -->
+  <main>
+    
+    <section class="section" id="section1">
+      <img src="img/oryx-sinfondo.gif" class="oryx" alt="">
+      <img src="img/tu estilo es tu identidad.png" class="estilo" alt="">
+    </section>
+
+    <section class="section" id="section2">
+      <img src="img/pri-abril-landing.png" alt="">
+    </section>
+
+    <section class="section" id="section3">
+      <img src="img/tamir.png" alt="">
+    </section>
+
+    <section class="section" id="section4">
+      <img src="img/section 4.png" alt="">
+      <div class="btn-ver-articulos"
+     onclick="window.open('http://camilapazcordoba.github.io/Aurea.github.io/', '_blank')">Ver artículos</div>
+    </section>
+  </main>
+
+  <!-- 🔹 FOOTER -->
+  <footer class="footer">
+    <div class="footer-item">Políticas y privacidad</div>
+    <div class="footer-item">Acerca de Aurea</div>
+    <div class="footer-item"> <img src="img/logo3.png" width="160px" alt=""></div>
+    <div class="footer-item">Contactos</div>
+    <div class="footer-item">Servicios al Cliente</div>
+  </footer>
+
+  <!-- 🔹 SCRIPT DEL MENÚ -->
+  
+  <script>
+  const menuIcon = document.querySelector('.menu-icon');
+  const navLinks = document.querySelector('.nav-links');
+
+  menuIcon.addEventListener('click', () => {
+    navLinks.classList.toggle('active'); //  activa/desactiva el menú
+  });
+  </script>
+
+
+</body>
+</html>
